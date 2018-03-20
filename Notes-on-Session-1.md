@@ -6,3 +6,4 @@
 - interactive demonstration in the Terminal can help elsewhere, too - for explaining/exploring differences in operating systems, you can ask people to type ‘pwd’ for example, and report whether they get forward or backslashes, and see their neighbours’ outputs.
 - in the Terminal, blue text on black background can be hard to distinguish from the back of the class; the advantage tough is that it’s the same colour scheme students using git-bash have.
 - good movement to/from screen; slowed down explanations and gave students time to process.
+- good focus on data management and naming
