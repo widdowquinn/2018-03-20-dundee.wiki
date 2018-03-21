@@ -1,2 +1,3 @@
 - Note to self: try the shared recipe example as something relatable (could also be a lab protocol for life scientists?)
 - The tutor should maybe only dive in to help learners 1:1 when all other helpers are engaged, to keep lesson flow going.
+- arguments for/against keeping .gitignore in the repo or ignoring it; a key one could be that teams of developers/workers on a repository should have a policy of what they keep or ignore/add to the repo - the .gitignore file codifies that clearly.
