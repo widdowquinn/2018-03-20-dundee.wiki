@@ -1,1 +1,2 @@
 - Note to self: try the shared recipe example as something relatable (could also be a lab protocol for life scientists?)
+- The tutor should maybe only dive in to help learners 1:1 when all other helpers are engaged, to keep lesson flow going.
