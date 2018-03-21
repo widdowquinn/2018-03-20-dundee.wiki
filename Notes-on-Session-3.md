@@ -5,3 +5,4 @@
   - github defaults to the SSH protocol url, which brings up one authentication window on Windows that doesnt’t work, then requires a second authentication at the command line
   - users with SSH set up, but no key stored at github get questions that require extra explanation
   - people not having accounts set up caused delays and people wondering what they’re doing
+- maybe turn 2FA off for the tutor while delivering the course
