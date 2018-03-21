@@ -7,3 +7,4 @@
   - people not having accounts set up caused delays and people wondering what they’re doing
 - maybe turn 2FA off for the tutor while delivering the course, or create a second SWC-specific account?
 - some students queried the motivation for using VC/git if they were ‘only doing data visualisation’ for example; could stress that this is good practice, remote backup, local undo, and so on.
+- diagramming the repo changes on the board could help
