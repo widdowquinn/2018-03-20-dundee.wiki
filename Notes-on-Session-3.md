@@ -8,4 +8,4 @@
 - maybe turn 2FA off for the tutor while delivering the course, or create a second SWC-specific account?
 - some students queried the motivation for using VC/git if they were ‘only doing data visualisation’ for example; could stress that this is good practice, remote backup, local undo, and so on.
 - diagramming the repo changes on the board could help
-- naming the repositories as <initials>_planets could make things clearer.
+- naming the repositories as *initials*_planets could make things clearer.
