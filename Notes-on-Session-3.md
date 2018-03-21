@@ -1,0 +1,1 @@
+- Note to self: try the shared recipe example as something relatable (could also be a lab protocol for life scientists?)
