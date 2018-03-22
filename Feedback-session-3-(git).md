@@ -8,6 +8,7 @@
 * clear explanations + help
 * good way to explain the use of the software
 * informative, well presented, content
+* far too compressed
 
 ## To work on
 
