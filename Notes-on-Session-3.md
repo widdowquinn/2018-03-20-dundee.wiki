@@ -5,7 +5,8 @@
   - github defaults to the SSH protocol url, which brings up one authentication window on Windows that doesnt’t work, then requires a second authentication at the command line
   - users with SSH set up, but no key stored at github get questions that require extra explanation
   - people not having accounts set up caused delays and people wondering what they’re doing
-- maybe turn 2FA off for the tutor while delivering the course, or create a second SWC-specific account?
+- maybe turn 2FA off for the tutor while delivering the course, or create a second SWC-specific account? **Yes deffo**
 - some students queried the motivation for using VC/git if they were ‘only doing data visualisation’ for example; could stress that this is good practice, remote backup, local undo, and so on.
 - diagramming the repo changes on the board could help
+- explained in words how e.g. Word files won't work. Maybe show an example of a binary file with git?
 - naming the repositories as *initials*_planets could make things clearer.
