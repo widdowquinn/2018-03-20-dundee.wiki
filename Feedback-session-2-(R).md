@@ -12,7 +12,7 @@
 - cover a wider range of data types?
 - a little slow on scripts and histograms will help
 
-## Green Stickies
+## Green Stickies
 
 - really good learning loads
 - introduction to R was clear. Thanks
